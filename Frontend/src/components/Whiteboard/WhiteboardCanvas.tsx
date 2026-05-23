@@ -260,7 +260,7 @@ function WhiteboardCanvas({
         {
           isDrawingMode: true,
           width:
-            window.innerWidth - 390,
+            window.innerWidth - 610,
           height:
             window.innerHeight - 70,
           backgroundColor:
@@ -428,7 +428,7 @@ function WhiteboardCanvas({
     const handleResize = () => {
 
       canvas.setWidth(
-        window.innerWidth - 390
+        window.innerWidth - 610
       );
 
       canvas.setHeight(

@@ -48,6 +48,12 @@ Infrastructure:
 
 ## Setup
 
+## Screenshots
+
+### Whiteboard
+
+![Whiteboard](./screenshots)
+
 ### Frontend
 
 ```bash

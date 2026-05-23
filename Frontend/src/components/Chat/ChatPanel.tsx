@@ -33,17 +33,18 @@ function ChatPanel({
   }
 
   return (
-    <div
-      className="
-        bg-white
-        border-start
-        d-flex
-        flex-column
-      "
-      style={{
-        width: '300px'
-      }}
-    >
+   <div
+  className="
+    bg-white
+    border-start
+    d-flex
+    flex-column
+    h-100
+  "
+  style={{
+    width: '300px'
+  }}
+>
 
       <div
         className="
