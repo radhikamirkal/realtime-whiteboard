@@ -1,0 +1,30 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f5f7fb;
+  font-family: Inter, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button {
+  border: none;
+}
+
+.canvas-container {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+@media (max-width: 768px) {
+
+  .chat-panel {
+    display: none;
+  }
+
+  .users-panel {
+    display: none;
+  }
+}
